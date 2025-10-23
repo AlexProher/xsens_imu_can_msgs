@@ -17,6 +17,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/DeltaQ.msg"
   "msg/Utc.msg"
   "msg/EulerAngles.msg"
+  "msg/LatLon.msg"
   
   DEPENDENCIES geometry_msgs std_msgs
 )
