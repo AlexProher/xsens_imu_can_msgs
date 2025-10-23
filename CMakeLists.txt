@@ -18,6 +18,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Utc.msg"
   "msg/EulerAngles.msg"
   "msg/LatLon.msg"
+  "msg/GnssReceiverStatus.msg"
+  "msg/GnssReceiverDop.msg"
   
   DEPENDENCIES geometry_msgs std_msgs
 )
